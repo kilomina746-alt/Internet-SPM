@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F6FA">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SPEED METER" android:textColor="#172B4D" android:textStyle="bold"
+            android:textSize="22sp" />
+        <TextView android:id="@+id/statusValue" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Pemantauan berhenti"
+            android:textColor="#64748B" android:layout_marginTop="6dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="28dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="150dp"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="#FFFFFF" android:padding="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="DOWNLOAD" android:textColor="#1685D1" android:textStyle="bold" />
+                <TextView android:id="@+id/downloadValue" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0 B/s" android:textSize="24sp"
+                    android:textStyle="bold" android:textColor="#172B4D" android:layout_marginTop="16dp" />
+            </LinearLayout>
+            <View android:layout_width="12dp" android:layout_height="1dp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="150dp"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                android:background="#FFFFFF" android:padding="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="UPLOAD" android:textColor="#16A085" android:textStyle="bold" />
+                <TextView android:id="@+id/uploadValue" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0 B/s" android:textSize="24sp"
+                    android:textStyle="bold" android:textColor="#172B4D" android:layout_marginTop="16dp" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/totalValue" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Total perangkat: --"
+            android:textColor="#475569" android:textSize="16sp" android:padding="18dp"
+            android:layout_marginTop="16dp" android:background="#FFFFFF" />
+        <Button android:id="@+id/startButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="MULAI MONITORING"
+            android:layout_marginTop="28dp" />
+        <Button android:id="@+id/stopButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="HENTIKAN" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Kecepatan dihitung dari perubahan trafik jaringan perangkat setiap detik. Angka total mengikuti penghitung trafik Android dan dapat berbeda dari pemakaian paket operator."
+            android:textColor="#64748B" android:textSize="12sp" android:layout_marginTop="20dp" />
+    </LinearLayout>
+</ScrollView>
